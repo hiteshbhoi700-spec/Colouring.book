@@ -43,8 +43,23 @@
   ],
   "levels": [
     {
+      "image": "IMG_20261208_101346.jpg",
+      "title": "Santa & Gift Chest",
+      "category": "festivals"
+    },
+    {
+      "image": "IMG_20261208_101402.jpg",
+      "title": "Cute Reindeer",
+      "category": "festivals"
+    },
+    {
       "image": "IMG_20261208_101414.jpg",
-      "title": "Test Level 1",
+      "title": "Elf & Teddy Bear",
+      "category": "festivals"
+    },
+    {
+      "image": "IMG_20261208_101431.jpg",
+      "title": "Santa, Reindeer & House",
       "category": "festivals"
     }
   ]
